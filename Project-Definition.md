@@ -1,0 +1,1 @@
+In this sidebar we will be grouping all non technical documents that allow us to define the project
